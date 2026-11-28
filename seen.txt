@@ -1600,3 +1600,7 @@ https://blog.n8n.io/fault-tolerance/
 https://www.youtube.com/shorts/gUlFwEG_lD0
 https://www.youtube.com/watch?v=wU-g8_FCsb8
 https://simonwillison.net/2026/Nov/27/datasette-charts/
+https://www.youtube.com/shorts/GGKq-QpRA1c
+https://www.youtube.com/shorts/DfrKr4d8IRA
+https://www.youtube.com/watch?v=brnXZLcs9v4
+https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
