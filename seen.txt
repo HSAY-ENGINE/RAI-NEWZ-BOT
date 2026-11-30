@@ -1606,3 +1606,6 @@ https://www.youtube.com/watch?v=brnXZLcs9v4
 https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 https://www.youtube.com/watch?v=XdKJxgvN-yI
 https://www.youtube.com/shorts/oiGL80JVD80
+https://www.youtube.com/shorts/-qMoJz4nbr0
+https://huggingface.co/blog/Arm/edge-ai-in-wonderland
+https://simonwillison.net/2026/Nov/29/lennys-podcast/
