@@ -1615,3 +1615,11 @@ https://www.youtube.com/shorts/B5V4GRW1rQI
 https://openai.com/business/customer-stories/netomi-2026
 https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 https://simonwillison.net/2026/Nov/30/week-progress/
+https://www.youtube.com/watch?v=yAcIHi2Tr2U
+https://www.youtube.com/watch?v=2PfpYZjPAxM
+https://www.youtube.com/shorts/HN-5MGIa4Js
+https://openai.com/index/openai-aws-reinvent-2026
+https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+https://huggingface.co/blog/allenai/dr-tulu2
+https://simonwillison.net/2026/Dec/1/josh-dunsterville/
+https://blog.n8n.io/introducing-self-healing-workflows/
