@@ -1623,3 +1623,7 @@ https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-acceler
 https://huggingface.co/blog/allenai/dr-tulu2
 https://simonwillison.net/2026/Dec/1/josh-dunsterville/
 https://blog.n8n.io/introducing-self-healing-workflows/
+https://www.youtube.com/watch?v=qDpU-JsDfz4
+https://www.youtube.com/shorts/vIr8rrD5XI0
+https://www.youtube.com/shorts/NtYOoa4MypA
+https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
