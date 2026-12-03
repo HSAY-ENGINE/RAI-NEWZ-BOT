@@ -1633,3 +1633,12 @@ https://openai.com/index/the-demand-for-frontier-intelligence
 https://huggingface.co/blog/allenai/molmoweb2
 https://simonwillison.net/2026/Dec/2/datasette-charts/
 https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/
+https://www.youtube.com/watch?v=rQktQuQajV0
+https://www.youtube.com/shorts/XLluTk3LyKY
+https://www.youtube.com/watch?v=FQ53mCCXVfU
+https://www.youtube.com/watch?v=csuqL67z0iE
+https://openai.com/business/customer-stories/intuit
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+https://huggingface.co/blog/allenai/molmo3
+https://simonwillison.net/2026/Dec/3/matthew-prince/
+https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/
