@@ -1642,3 +1642,7 @@ https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 https://huggingface.co/blog/allenai/molmo3
 https://simonwillison.net/2026/Dec/3/matthew-prince/
 https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/
+https://openai.com/index/how-we-measure-alignment
+https://huggingface.co/blog/qwen4
+https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+https://blog.n8n.io/llm-evaluation/
