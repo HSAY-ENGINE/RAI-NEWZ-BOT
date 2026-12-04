@@ -1646,3 +1646,10 @@ https://openai.com/index/how-we-measure-alignment
 https://huggingface.co/blog/qwen4
 https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
 https://blog.n8n.io/llm-evaluation/
+https://www.youtube.com/watch?v=vWbrjkqwXkQ
+https://www.youtube.com/watch?v=lOIiZD4iuto
+https://www.youtube.com/shorts/IexHFMKgfKE
+https://www.youtube.com/watch?v=Eg2GzWmm9Mw
+https://openai.com/index/expanding-ai-access-california-government
+https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+https://simonwillison.net/2026/Dec/4/november/
