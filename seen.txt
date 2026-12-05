@@ -1655,3 +1655,10 @@ https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 https://simonwillison.net/2026/Dec/4/november/
 https://www.youtube.com/shorts/nXPFIw10Ric
 https://simonwillison.net/2026/Dec/5/lawrence-lessig/
+https://www.youtube.com/shorts/MnpZBhxzFss
+https://www.youtube.com/watch?v=HObNbNKusfU
+https://www.youtube.com/watch?v=M7DZS0WnrGA
+https://www.youtube.com/shorts/qW-E2u4GP9o
+https://openai.com/index/joint-statement-recent-advances-cryptography
+https://www.anthropic.com/news/joint-statement-cryptography
+https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
