@@ -1653,3 +1653,5 @@ https://www.youtube.com/watch?v=Eg2GzWmm9Mw
 https://openai.com/index/expanding-ai-access-california-government
 https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 https://simonwillison.net/2026/Dec/4/november/
+https://www.youtube.com/shorts/nXPFIw10Ric
+https://simonwillison.net/2026/Dec/5/lawrence-lessig/
