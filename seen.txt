@@ -1662,3 +1662,4 @@ https://www.youtube.com/shorts/qW-E2u4GP9o
 https://openai.com/index/joint-statement-recent-advances-cryptography
 https://www.anthropic.com/news/joint-statement-cryptography
 https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
+https://simonwillison.net/2026/Dec/5/datasette-agent/
