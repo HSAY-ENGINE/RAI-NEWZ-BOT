@@ -1667,3 +1667,11 @@ https://www.youtube.com/watch?v=Nl9BQRE5FqU
 https://www.youtube.com/shorts/-JvzhXYqjaY
 https://www.youtube.com/watch?v=zD6SpEH2wlk
 https://simonwillison.net/2026/Dec/6/datasette-apps/
+https://www.youtube.com/watch?v=S402tNrNeg4
+https://www.youtube.com/shorts/F3-3L9NtaeY
+https://www.youtube.com/watch?v=bprl-MykwXQ
+https://www.youtube.com/shorts/hB5sq4QV6NA
+https://www.youtube.com/shorts/eGdvyXMnuxA
+https://huggingface.co/blog/harness-adapters-for-all
+https://simonwillison.net/2026/Dec/7/llm/
+https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/
