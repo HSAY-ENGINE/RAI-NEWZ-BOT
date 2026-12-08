@@ -1675,3 +1675,7 @@ https://www.youtube.com/shorts/eGdvyXMnuxA
 https://huggingface.co/blog/harness-adapters-for-all
 https://simonwillison.net/2026/Dec/7/llm/
 https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/
+https://www.youtube.com/shorts/GpIcT6eJyfw
+https://openai.com/index/millennium-expands-openai-access
+https://huggingface.co/blog/ssh-post-quantum
+https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/
