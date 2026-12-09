@@ -1688,3 +1688,6 @@ https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-yo
 https://huggingface.co/blog/allenai/specter3
 https://simonwillison.net/2026/Dec/8/earshot/
 https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/
+https://www.youtube.com/watch?v=6PsQb-ENdvU
+https://huggingface.co/blog/recall-eval
+https://simonwillison.net/2026/Dec/9/datasette/
