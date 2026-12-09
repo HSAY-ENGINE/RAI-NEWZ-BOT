@@ -1679,3 +1679,12 @@ https://www.youtube.com/shorts/GpIcT6eJyfw
 https://openai.com/index/millennium-expands-openai-access
 https://huggingface.co/blog/ssh-post-quantum
 https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/
+https://www.youtube.com/watch?v=9cAkSBXcPUk
+https://www.youtube.com/watch?v=9rDDbhmrXOk
+https://www.youtube.com/watch?v=7DuqiSJj5kA
+https://www.youtube.com/watch?v=YgfF2JhrOU0
+https://openai.com/index/vulnerability-response-with-ai
+https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+https://huggingface.co/blog/allenai/specter3
+https://simonwillison.net/2026/Dec/8/earshot/
+https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/
