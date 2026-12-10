@@ -1697,3 +1697,10 @@ https://openai.com/index/violence-interventions-in-chatgpt
 https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
 https://simonwillison.net/2026/Dec/10/donate/
 https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/
+https://www.youtube.com/watch?v=BsfkD3cw1fU
+https://www.youtube.com/watch?v=0cvZ-pJV0Zo
+https://openai.com/index/investing-in-san-francisco-housing
+https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1/
+https://huggingface.co/blog/allenai/google-cloud-neurips
+https://simonwillison.net/2026/Dec/10/claude-model-4/
+https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/
