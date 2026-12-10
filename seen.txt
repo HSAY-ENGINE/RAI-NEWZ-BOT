@@ -1691,3 +1691,9 @@ https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/
 https://www.youtube.com/watch?v=6PsQb-ENdvU
 https://huggingface.co/blog/recall-eval
 https://simonwillison.net/2026/Dec/9/datasette/
+https://www.youtube.com/shorts/tFy9VPSs1Xw
+https://www.youtube.com/shorts/epWzsTTrEBQ
+https://openai.com/index/violence-interventions-in-chatgpt
+https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+https://simonwillison.net/2026/Dec/10/donate/
+https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/
