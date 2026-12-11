@@ -1709,3 +1709,10 @@ https://www.anthropic.com/news/risk-report-updates
 https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
 https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
+https://www.youtube.com/watch?v=kgycqNmuw30
+https://www.youtube.com/watch?v=NKWjJAZC9os
+https://openai.com/business/customer-stories/mozilla-firefox-security
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+https://huggingface.co/blog/training-swarms-part-2
+https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
+https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-system-with-nod-and-philips-hue/
