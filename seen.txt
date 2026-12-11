@@ -1704,3 +1704,8 @@ https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-tra
 https://huggingface.co/blog/allenai/google-cloud-neurips
 https://simonwillison.net/2026/Dec/10/claude-model-4/
 https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/
+https://www.youtube.com/watch?v=tDE2FVehUw4
+https://www.anthropic.com/news/risk-report-updates
+https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
