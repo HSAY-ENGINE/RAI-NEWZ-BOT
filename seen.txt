@@ -1719,3 +1719,7 @@ https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-syste
 https://openai.com/index/introducing-gpt-6-3-astra
 https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
 https://blog.n8n.io/personal-ai-agents/
+https://www.youtube.com/shorts/-HajZWdnZ-s
+https://www.youtube.com/watch?v=hFwmaT80h3k
+https://www.youtube.com/shorts/XubpWLQbqZg
+https://www.youtube.com/watch?v=qJ-yMKolJPA
