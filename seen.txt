@@ -1716,3 +1716,6 @@ https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-conges
 https://huggingface.co/blog/training-swarms-part-2
 https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
 https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-system-with-nod-and-philips-hue/
+https://openai.com/index/introducing-gpt-6-3-astra
+https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+https://blog.n8n.io/personal-ai-agents/
