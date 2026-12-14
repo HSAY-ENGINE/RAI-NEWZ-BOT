@@ -1730,3 +1730,11 @@ https://www.youtube.com/watch?v=8ccw0DznyRQ
 https://www.youtube.com/watch?v=_Exaxtb34Uc
 https://www.youtube.com/shorts/z3k6g6RjQ9g
 https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+https://www.youtube.com/watch?v=pcAHBLaR3jY
+https://www.youtube.com/shorts/3OWGetv_zGk
+https://www.youtube.com/shorts/PfUmHyuVkgA
+https://www.youtube.com/watch?v=A7vPE_5yWxE
+https://www.youtube.com/watch?v=1cuWKf3u6SM
+https://www.youtube.com/watch?v=IKJOHundGD0
+https://openai.com/index/norad-tracks-santa-2026
+https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/
