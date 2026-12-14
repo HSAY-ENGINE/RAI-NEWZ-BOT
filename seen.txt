@@ -1728,3 +1728,5 @@ https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 https://www.youtube.com/watch?v=XU37Qnqv23o
 https://www.youtube.com/watch?v=8ccw0DznyRQ
 https://www.youtube.com/watch?v=_Exaxtb34Uc
+https://www.youtube.com/shorts/z3k6g6RjQ9g
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/
