@@ -1738,3 +1738,8 @@ https://www.youtube.com/watch?v=1cuWKf3u6SM
 https://www.youtube.com/watch?v=IKJOHundGD0
 https://openai.com/index/norad-tracks-santa-2026
 https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/
+https://www.youtube.com/watch?v=SNiOGPa752Q
+https://www.youtube.com/shorts/-gJImjAJ9mM
+https://www.youtube.com/shorts/jkyNtE7BXlc
+https://huggingface.co/blog/ibm-research/programmatic-inference
+https://simonwillison.net/2026/Dec/14/refactoring-tables/
