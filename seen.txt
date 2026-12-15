@@ -1743,3 +1743,14 @@ https://www.youtube.com/shorts/-gJImjAJ9mM
 https://www.youtube.com/shorts/jkyNtE7BXlc
 https://huggingface.co/blog/ibm-research/programmatic-inference
 https://simonwillison.net/2026/Dec/14/refactoring-tables/
+https://www.youtube.com/watch?v=OvlxQGTuwow
+https://www.youtube.com/shorts/arDChGn9LJI
+https://www.youtube.com/watch?v=B0ORCHd6VBM
+https://www.youtube.com/watch?v=eDxivJuAP6k
+https://www.youtube.com/watch?v=ufDPeZyYPAo
+https://openai.com/index/the-judgement-bubble
+https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+https://simonwillison.net/2026/Dec/15/hn-50906511/
+https://blog.n8n.io/workflows-in-your-skills/
