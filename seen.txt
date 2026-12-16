@@ -1761,3 +1761,11 @@ https://www.youtube.com/watch?v=WsdgTvE8N4A
 https://www.youtube.com/shorts/5IMJ5D3wQBU
 https://openai.com/business/customer-stories/deutsche-telekom-iaw
 https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/
+https://www.youtube.com/watch?v=QOscc5DLlRQ
+https://www.youtube.com/watch?v=jyEgUPzSzA0
+https://www.youtube.com/shorts/zmVtWmWrfFY
+https://www.anthropic.com/news/model-hardware-standard-arm
+https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+https://simonwillison.net/2026/Dec/16/sighting-420517649/
+https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/
