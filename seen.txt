@@ -1757,3 +1757,7 @@ https://blog.n8n.io/workflows-in-your-skills/
 https://www.youtube.com/shorts/o3wQChrh56k
 https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://simonwillison.net/2026/Dec/16/datasette/
+https://www.youtube.com/watch?v=WsdgTvE8N4A
+https://www.youtube.com/shorts/5IMJ5D3wQBU
+https://openai.com/business/customer-stories/deutsche-telekom-iaw
+https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/
