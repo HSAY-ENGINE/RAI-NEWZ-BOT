@@ -1754,3 +1754,6 @@ https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-productio
 https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
 https://simonwillison.net/2026/Dec/15/hn-50906511/
 https://blog.n8n.io/workflows-in-your-skills/
+https://www.youtube.com/shorts/o3wQChrh56k
+https://www.anthropic.com/news/policy-principles-embedded-evaluators
+https://simonwillison.net/2026/Dec/16/datasette/
