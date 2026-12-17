@@ -1773,3 +1773,10 @@ https://www.youtube.com/shorts/6LYzl-14RzU
 https://www.youtube.com/watch?v=Vqa1avJhcUI
 https://simonwillison.net/2026/Dec/16/datasette-enrichments/
 https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/
+https://www.youtube.com/watch?v=7GZkLqD6qJg
+https://www.youtube.com/watch?v=roVkl8UGkEI
+https://www.youtube.com/watch?v=0GFJIq8QNbY
+https://openai.com/index/global-post-election-report
+https://www.anthropic.com/conjectures
+https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+https://blog.n8n.io/partner-ecosystem-2026/
