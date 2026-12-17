@@ -1769,3 +1769,7 @@ https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 https://simonwillison.net/2026/Dec/16/sighting-420517649/
 https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/
+https://www.youtube.com/shorts/6LYzl-14RzU
+https://www.youtube.com/watch?v=Vqa1avJhcUI
+https://simonwillison.net/2026/Dec/16/datasette-enrichments/
+https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/
