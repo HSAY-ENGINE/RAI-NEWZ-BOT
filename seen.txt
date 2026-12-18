@@ -1784,3 +1784,7 @@ https://www.youtube.com/shorts/gPHHwIfr_7Y
 https://www.youtube.com/shorts/3kBpX1WSlls
 https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
 https://simonwillison.net/2026/Dec/18/hang-xu/
+https://www.youtube.com/watch?v=HraE-IWuSvQ
+https://www.youtube.com/shorts/CXk6RzbaDJE
+https://openai.com/index/how-we-built-intelligent-ui
+https://blog.n8n.io/new-in-n8n-agents-guardrails/
