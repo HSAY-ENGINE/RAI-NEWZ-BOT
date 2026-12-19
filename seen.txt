@@ -1788,3 +1788,9 @@ https://www.youtube.com/watch?v=HraE-IWuSvQ
 https://www.youtube.com/shorts/CXk6RzbaDJE
 https://openai.com/index/how-we-built-intelligent-ui
 https://blog.n8n.io/new-in-n8n-agents-guardrails/
+https://www.youtube.com/watch?v=shv234jzvXY
+https://www.youtube.com/shorts/oskD0OhhjgA
+https://www.youtube.com/shorts/K18gbE4VI6Q
+https://openai.com/index/human-oversight-of-ai-research
+https://www.anthropic.com/news/expanding-safeguards-ai-research
+https://simonwillison.net/2026/Dec/18/search-open-data-portals/
