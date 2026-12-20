@@ -1797,3 +1797,5 @@ https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 https://www.youtube.com/shorts/xgPeFszRqwY
 https://www.youtube.com/watch?v=OWwjZeZnuOY
 https://www.youtube.com/watch?v=9WxDKVf3DWY
+https://www.youtube.com/shorts/sc5FZd6e9gk
+https://simonwillison.net/2026/Dec/19/datasette-io/
