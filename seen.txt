@@ -1801,3 +1801,4 @@ https://www.youtube.com/shorts/sc5FZd6e9gk
 https://simonwillison.net/2026/Dec/19/datasette-io/
 https://www.youtube.com/watch?v=D80KFhH3tUw
 https://www.youtube.com/watch?v=xrNpxpGz_os
+https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
