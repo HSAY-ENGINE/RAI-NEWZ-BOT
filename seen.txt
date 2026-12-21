@@ -1802,3 +1802,10 @@ https://simonwillison.net/2026/Dec/19/datasette-io/
 https://www.youtube.com/watch?v=D80KFhH3tUw
 https://www.youtube.com/watch?v=xrNpxpGz_os
 https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+https://www.youtube.com/watch?v=e_MSUMAZ3B0
+https://www.youtube.com/watch?v=eXatkJ2p0k8
+https://www.youtube.com/shorts/yHx0w2YPVzQ
+https://openai.com/index/voyager
+https://www.anthropic.com/news/updating-claudes-constitution
+https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+https://simonwillison.net/2026/Dec/21/datasette-files/
