@@ -1809,3 +1809,7 @@ https://openai.com/index/voyager
 https://www.anthropic.com/news/updating-claudes-constitution
 https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 https://simonwillison.net/2026/Dec/21/datasette-files/
+https://www.youtube.com/watch?v=JZEhiOPv0Fs
+https://www.youtube.com/shorts/37n60kgA6U4
+https://www.youtube.com/watch?v=e_7gMyGeM1Q
+https://simonwillison.net/2026/Dec/21/artificial-analysis/
