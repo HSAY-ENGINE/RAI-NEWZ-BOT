@@ -1820,3 +1820,6 @@ https://www.youtube.com/watch?v=F0seD1tT74E
 https://openai.com/index/chatgpt-financial-services-updates
 https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
 https://blog.n8n.io/intelligence-is-not-judgment/
+https://www.youtube.com/shorts/dBz4wBl6lGc
+https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
+https://blog.n8n.io/api-pagination/
