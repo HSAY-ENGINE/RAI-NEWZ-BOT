@@ -1823,3 +1823,10 @@ https://blog.n8n.io/intelligence-is-not-judgment/
 https://www.youtube.com/shorts/dBz4wBl6lGc
 https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
 https://blog.n8n.io/api-pagination/
+https://www.youtube.com/shorts/q91oImliFYw
+https://www.youtube.com/watch?v=_YRSEH3D9aw
+https://www.youtube.com/watch?v=qFB8QOiT4F4
+https://openai.com/index/animating-worlds
+https://simonwillison.net/2026/Dec/23/boris-cherny/
+https://blog.n8n.io/data-transformation-tools/
+https://yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo
