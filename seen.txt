@@ -1830,3 +1830,6 @@ https://openai.com/index/animating-worlds
 https://simonwillison.net/2026/Dec/23/boris-cherny/
 https://blog.n8n.io/data-transformation-tools/
 https://yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo
+https://www.youtube.com/shorts/M3jNDZ2C1X0
+https://www.youtube.com/shorts/-_oJISSTDUU
+https://simonwillison.net/2026/Dec/23/datasette-edit/
