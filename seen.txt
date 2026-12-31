@@ -1867,3 +1867,8 @@ https://www.youtube.com/watch?v=gUOe-SmydV8
 https://www.youtube.com/shorts/VI0DxRpC2yg
 https://www.youtube.com/shorts/yqNgV3vsnsY
 https://simonwillison.net/2026/Dec/30/helen-toner/
+https://www.youtube.com/watch?v=wcggb08BiX4
+https://www.youtube.com/shorts/rv4Y7M4uGGs
+https://www.youtube.com/watch?v=7Z8--OY0HJA
+https://www.youtube.com/watch?v=7act2C9Vwm0
+https://huggingface.co/blog/agentic-resource-discovery
