@@ -1872,3 +1872,6 @@ https://www.youtube.com/shorts/rv4Y7M4uGGs
 https://www.youtube.com/watch?v=7Z8--OY0HJA
 https://www.youtube.com/watch?v=7act2C9Vwm0
 https://huggingface.co/blog/agentic-resource-discovery
+https://www.youtube.com/shorts/5kfqlWzKqDA
+https://www.youtube.com/shorts/XXtvl6omJTE
+https://simonwillison.net/2027/Jan/1/ben-collins/
